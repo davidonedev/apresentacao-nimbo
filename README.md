@@ -2,6 +2,8 @@
 
 Sistema de agendamento online para comércios locais, como barbearias. O cliente reserva pelo celular, e o negócio administra agenda, equipe e serviços em um só lugar.
 
+Atualmente o projeto está em um processo de testes e em constantes melhorias.
+
 **Site:** https://nimbo-dusky.vercel.app
 
 > Este repositório é a apresentação do projeto. O código-fonte é privado.
